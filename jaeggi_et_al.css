@@ -1,0 +1,24 @@
+body {
+text-align: center;
+    }
+
+#grid {
+display: grid;
+grid-template-columns: repeat(3,100px);
+grid-template-rows: repeat(3,100px);
+justify-content: center;
+gap: 10px;
+margin: 20px auto;
+    }
+.square {
+border-radius: 8px;
+background: white;
+    }
+.square_black {
+border-radius: 8px;
+background: black;
+    }
+.start_pause {
+border-radius: 8px;
+background: green;
+    }
